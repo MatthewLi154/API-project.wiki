@@ -1,11 +1,3 @@
-# `Meetup API Project`
-
-## Database Schema Design
-
-![alt text](https://i.imgur.com/4ZAkhfm.png)
-
-## API Documentation
-
 ## USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
