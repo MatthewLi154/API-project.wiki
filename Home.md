@@ -7,7 +7,7 @@ Weebup is a clone website of Meetup, but specifically for anime enjoyers and ent
 [Feature List](https://github.com/MatthewLi154/API-project/wiki/FEATURE-LIST)
 [API Documentation](https://github.com/MatthewLi154/API-project/wiki/API-DOCUMENTATION)
 [Database Schema](https://github.com/MatthewLi154/API-project/wiki/DATABASE-SCHEMA)
-[Frontend Routes](https://github.com/MatthewLi154/API-project/wiki/API-DOCUMENTATION)
+[Redux State Shape](https://github.com/MatthewLi154/API-project/wiki/REDUX-STATE-SHAPE)
 
 # Built with
 
