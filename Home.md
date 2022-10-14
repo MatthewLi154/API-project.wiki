@@ -13,7 +13,7 @@ Weebup is a clone website of Meetup, but specifically for anime enjoyers and ent
 
 <h4>JavaScript</h4>
 <h4>PostgreSQL</h4>
-<h4>Seuqlize</h4>
+<h4>Sequelize</h4>
 <h4>Express</h4>
 <h4>React</h4>
 <h4>Redux</h4>
