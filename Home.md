@@ -18,7 +18,10 @@ Weebup is a clone website of Meetup, but specifically for anime enjoyers and ent
 <h4>React</h4>
 <h4>Redux</h4>
 
+# API Documentation
+
+# Database Schema
+
 # Feature List
 
-
-# Backend Routes
+# Redux State Shape
