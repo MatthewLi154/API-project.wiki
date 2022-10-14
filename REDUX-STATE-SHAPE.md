@@ -1,4 +1,5 @@
-```store = {
+```
+store = {
   session: {},
   groups: {
     allGroups: {
@@ -44,4 +45,5 @@
       Attendees: [attendeeData],
     },
   },
-};```
+};
+```
