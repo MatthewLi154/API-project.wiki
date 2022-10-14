@@ -29,8 +29,16 @@ Redux
 
 # API Documentation
 
+Contains backend routes and database information
+
 # Database Schema
+
+Visualization of the database and associations for groups, events, and users and other relevant data.
 
 # Feature List
 
+This section lists the functional features implemented in the clone site.
+
 # Redux State Shape
+
+Store object of the slice of states in Redux
