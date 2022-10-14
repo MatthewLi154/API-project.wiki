@@ -27,7 +27,7 @@ React
 <br />
 Redux
 
-# API Documentation(https://github.com/MatthewLi154/API-project/wiki/API-DOCUMENTATION)
+# API Documentation
 
 # Database Schema
 
