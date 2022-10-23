@@ -12,7 +12,7 @@
 <li>Visuals are nice to have for users to gain a better idea of an event. Users can add event images to the event</li>
 <li>Weather might be bad for a particular day. Users can delete an event if they are event organizer or co-host of event</li>
 
-Some image references
+## Images for reference
 
 Create a group with full front end validation for each user input.
 
